@@ -1,0 +1,12 @@
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary PDF intermediates
+_tmp_*.pdf
