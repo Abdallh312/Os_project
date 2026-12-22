@@ -9,7 +9,7 @@ import pymupdf
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CHARTS_DIR = os.path.join(BASE_DIR, "charts")
-OUTPUT_PDF = os.path.join(BASE_DIR, "CET212_Project7_Disk_Scheduling_Report.pdf")
+OUTPUT_PDF = os.path.join(os.path.dirname(BASE_DIR), "pdf", "CET212_Project7_Disk_Scheduling_Report.pdf")
 COVER_PDF = os.path.join(BASE_DIR, "_tmp_cover.pdf")
 BODY_PDF = os.path.join(BASE_DIR, "_tmp_body.pdf")
 
